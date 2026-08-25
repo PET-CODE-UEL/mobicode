@@ -1,0 +1,2501 @@
+{
+ "arquivo": "Mobi Code FINAL",
+ "file_key": "KjBcJ6yLFYA5sKf4Pf3ucZ",
+ "pagina": "Prototipo Final",
+ "baixado_em": "2026-08-21 11:18",
+ "telas": [
+  {
+   "secao": "geral",
+   "nome": "login",
+   "node_id": "86:4105",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/geral/login.png",
+   "assets": [
+    "_icones/icon-2.svg",
+    "_icones/text.svg",
+    "_icones/vector.svg"
+   ]
+  },
+  {
+   "secao": "geral",
+   "nome": "login",
+   "node_id": "938:4450",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/geral/login-2.png",
+   "assets": [
+    "_icones/frame.svg",
+    "_icones/group-2.svg",
+    "_icones/group.svg",
+    "_icones/icon-2.svg"
+   ]
+  },
+  {
+   "secao": "geral",
+   "nome": "login",
+   "node_id": "966:3721",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/geral/login-3.png",
+   "assets": [
+    "_icones/frame.svg",
+    "_icones/group-2.svg",
+    "_icones/group.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4325",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/arrow-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4338",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-2.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/arrow-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4351",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-3.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "93:1325",
+   "tamanho": [
+    791,
+    2212
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-4.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/icon-2.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4195",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-5.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/icon-2.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4213",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-6.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4226",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-7.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "fazer-cadastro",
+   "node_id": "86:4239",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/fazer-cadastro-8.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "confirmar-codigo",
+   "node_id": "86:4252",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/confirmar-codigo.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "codigo-cel-erro",
+   "node_id": "86:4265",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/codigo-cel-erro.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "codigo-cel-certio",
+   "node_id": "424:1257",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/criar-conta/codigo-cel-certio.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "popup pais responsaveis",
+   "node_id": "86:4278",
+   "tamanho": [
+    710,
+    436
+   ],
+   "imagem": "telas/criar-conta/popup-pais-responsaveis.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg"
+   ]
+  },
+  {
+   "secao": "criar-conta",
+   "nome": "popup sucesso",
+   "node_id": "143:851",
+   "tamanho": [
+    635,
+    353
+   ],
+   "imagem": "telas/criar-conta/popup-sucesso.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg"
+   ]
+  },
+  {
+   "secao": "geral",
+   "nome": "Home",
+   "node_id": "164:1038",
+   "tamanho": [
+    791,
+    3109
+   ],
+   "imagem": "telas/geral/home.png",
+   "assets": [
+    "_icones/business-center-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/contactless-rounded.svg",
+    "_icones/credit-card-rounded-3.svg",
+    "_icones/credit-card-rounded.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/directions-bus-rounded-3.svg",
+    "_icones/group-4-2.svg",
+    "_icones/group-5-2.svg",
+    "_icones/help-rounded.svg",
+    "_icones/home-rounded-2.svg",
+    "_icones/house-rounded-2.svg",
+    "_icones/monetization-on-rounded.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg",
+    "_icones/rectangle-1-2.svg",
+    "_icones/search.svg",
+    "_icones/star-rounded-2.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "aba-cartão",
+   "node_id": "160:874",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/aba-cartao.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg",
+    "_icones/contactless-rounded.svg",
+    "_icones/credit-card-rounded-4.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/edit-document-rounded.svg",
+    "_icones/group-4.svg",
+    "_icones/group-5.svg",
+    "_icones/history-rounded.svg",
+    "_icones/home-rounded.svg",
+    "_icones/monetization-on-rounded-2.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "histórico",
+   "node_id": "512:1290",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/historico.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/calendar-today-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/credit-card-rounded-4.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/download-rounded.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/filter-alt-rounded.svg",
+    "_icones/home-rounded.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "solicitar-passe 01",
+   "node_id": "561:1380",
+   "tamanho": [
+    791,
+    1892
+   ],
+   "imagem": "telas/cartao-transporte/solicitar-passe-01.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/credit-card-rounded.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/home-rounded-2.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "renovar-passe 02",
+   "node_id": "854:7209",
+   "tamanho": [
+    791,
+    1892
+   ],
+   "imagem": "telas/cartao-transporte/renovar-passe-02.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/credit-card-rounded.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/home-rounded-2.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "aba-cartão-sem-login",
+   "node_id": "451:1583",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/aba-cartao-sem-login.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg",
+    "_icones/credit-card-rounded-4.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/error-rounded.svg",
+    "_icones/group-4.svg",
+    "_icones/history-rounded.svg",
+    "_icones/home-rounded.svg",
+    "_icones/monetization-on-rounded-2.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "cartão-usando",
+   "node_id": "405:1533",
+   "tamanho": [
+    791,
+    1823
+   ],
+   "imagem": "telas/cartao-transporte/cartao-usando.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/contactless-rounded-3.svg",
+    "_imagens/foto-perfil.jpg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "cartão-recarga",
+   "node_id": "482:2043",
+   "tamanho": [
+    791,
+    1823
+   ],
+   "imagem": "telas/cartao-transporte/cartao-recarga.png",
+   "assets": [
+    "_icones/add-circle-rounded.svg",
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/do-not-disturb-on-rounded.svg",
+    "_icones/open-in-new-rounded.svg",
+    "_icones/school-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "popup NFC",
+   "node_id": "405:1491",
+   "tamanho": [
+    635,
+    452
+   ],
+   "imagem": "telas/cartao-transporte/popup-nfc.png",
+   "assets": []
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "popup pagamento",
+   "node_id": "508:1994",
+   "tamanho": [
+    635,
+    415
+   ],
+   "imagem": "telas/cartao-transporte/popup-pagamento.png",
+   "assets": [
+    "_icones/open-in-new-rounded.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "solicitar-passe 02",
+   "node_id": "574:1803",
+   "tamanho": [
+    791,
+    2510
+   ],
+   "imagem": "telas/cartao-transporte/solicitar-passe-02.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/done-rounded.svg",
+    "_icones/progress-bars-3.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "renovar-passe 03",
+   "node_id": "854:7232",
+   "tamanho": [
+    791,
+    2652
+   ],
+   "imagem": "telas/cartao-transporte/renovar-passe-03.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/done-rounded.svg",
+    "_icones/progress-bars-3.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "solicitar-passe 03",
+   "node_id": "585:2057",
+   "tamanho": [
+    727,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/solicitar-passe-03.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/done-rounded.svg",
+    "_icones/icon-2.svg",
+    "_icones/progress-bars.svg",
+    "_icones/radio-2.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "renovar-passe 04",
+   "node_id": "854:7287",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/renovar-passe-04.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/done-rounded.svg",
+    "_icones/icon-2.svg",
+    "_icones/progress-bars-3.svg",
+    "_icones/radio-2.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "solicitar-passe 04",
+   "node_id": "614:1665",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/solicitar-passe-04.png",
+   "assets": [
+    "_icones/add-2-rounded.svg",
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/download-rounded.svg",
+    "_icones/edit-rounded.svg",
+    "_icones/radio.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "renovar-passe 01",
+   "node_id": "854:7302",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/renovar-passe-01.png",
+   "assets": [
+    "_icones/add-2-rounded.svg",
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/download-rounded.svg",
+    "_icones/edit-rounded.svg",
+    "_icones/radio.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "solicitar-passe 05",
+   "node_id": "585:2255",
+   "tamanho": [
+    791,
+    3116
+   ],
+   "imagem": "telas/cartao-transporte/solicitar-passe-05.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/done-rounded.svg",
+    "_icones/progress-bars-3.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "solicitar-passe 06",
+   "node_id": "585:2722",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/solicitar-passe-06.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-left-rounded.svg",
+    "_icones/done-rounded-2.svg",
+    "_icones/download-rounded-2.svg",
+    "_icones/picture-as-pdf-rounded.svg",
+    "_icones/progress-bars-2.svg"
+   ]
+  },
+  {
+   "secao": "cartao-transporte",
+   "nome": "renovar-passe 06",
+   "node_id": "854:7409",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/cartao-transporte/renovar-passe-06.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-left-rounded.svg",
+    "_icones/done-rounded-2.svg",
+    "_icones/download-rounded-2.svg",
+    "_icones/picture-as-pdf-rounded.svg",
+    "_icones/progress-bars-2.svg"
+   ]
+  },
+  {
+   "secao": "geral",
+   "nome": "renovar-passe 05",
+   "node_id": "854:7341",
+   "tamanho": [
+    791,
+    3258
+   ],
+   "imagem": "telas/geral/renovar-passe-05.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/done-rounded.svg",
+    "_icones/progress-bars-3.svg"
+   ]
+  },
+  {
+   "secao": "linhas",
+   "nome": "linhas",
+   "node_id": "621:1899",
+   "tamanho": [
+    791,
+    2073
+   ],
+   "imagem": "telas/linhas/linhas.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg",
+    "_icones/directions-bus-rounded-3.svg",
+    "_icones/rectangle-1-2.svg",
+    "_icones/rectangle-1-6.svg",
+    "_icones/search.svg",
+    "_icones/star-rounded-2.svg"
+   ]
+  },
+  {
+   "secao": "linhas",
+   "nome": "linha-detalhe",
+   "node_id": "718:1981",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/linhas/linha-detalhe.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/code-3.svg",
+    "_icones/credit-card-rounded.svg",
+    "_icones/directions-bus-rounded-4.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/home-rounded.svg",
+    "_icones/icon.svg",
+    "_icones/map-markers-2.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg",
+    "_icones/ponto-proximo.svg",
+    "_icones/rectangle-1-8.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/swap-vert-rounded.svg",
+    "_imagens/mapa-linha-detalhe.jpg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "pontos",
+   "node_id": "761:4458",
+   "tamanho": [
+    791,
+    1823
+   ],
+   "imagem": "telas/pontos/pontos.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/rectangle-1-2.svg",
+    "_icones/search.svg",
+    "_icones/star-rounded-2.svg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "ponto-detalhe",
+   "node_id": "761:4479",
+   "tamanho": [
+    791,
+    1758
+   ],
+   "imagem": "telas/pontos/ponto-detalhe.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/code-4.svg",
+    "_icones/code.svg",
+    "_icones/directions-rounded.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/rectangle-1-5.svg",
+    "_icones/rectangle-1-6.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-1.svg",
+    "_icones/star-rounded.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "reorganizar-home",
+   "node_id": "854:9102",
+   "tamanho": [
+    791,
+    1823
+   ],
+   "imagem": "telas/pontos/reorganizar-home.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/frame-322.svg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "locais-salvos",
+   "node_id": "854:9408",
+   "tamanho": [
+    791,
+    1823
+   ],
+   "imagem": "telas/pontos/locais-salvos.png",
+   "assets": [
+    "_icones/add-circle-rounded.svg",
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/business-center-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/house-rounded-2.svg",
+    "_icones/star-rounded-2.svg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "adicionar-local",
+   "node_id": "854:9541",
+   "tamanho": [
+    791,
+    1823
+   ],
+   "imagem": "telas/pontos/adicionar-local.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "editar-informaçoes",
+   "node_id": "854:9888",
+   "tamanho": [
+    791,
+    2128
+   ],
+   "imagem": "telas/pontos/editar-informacoes.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/icon-2.svg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "editar-informaçoes",
+   "node_id": "854:10292",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/pontos/editar-informacoes-2.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/icon-2.svg"
+   ]
+  },
+  {
+   "secao": "pontos",
+   "nome": "confirmaçao email",
+   "node_id": "854:10685",
+   "tamanho": [
+    673,
+    508
+   ],
+   "imagem": "telas/pontos/confirmacao-email.png",
+   "assets": []
+  },
+  {
+   "secao": "pontos",
+   "nome": "reenvio email",
+   "node_id": "854:10852",
+   "tamanho": [
+    673,
+    432
+   ],
+   "imagem": "telas/pontos/reenvio-email.png",
+   "assets": []
+  },
+  {
+   "secao": "pontos",
+   "nome": "perfil",
+   "node_id": "854:6331",
+   "tamanho": [
+    791,
+    2121
+   ],
+   "imagem": "telas/pontos/perfil.png",
+   "assets": [
+    "_icones/chevron-right-rounded.svg",
+    "_icones/icon-3.svg",
+    "_icones/icon-4.svg",
+    "_icones/switch.svg",
+    "_imagens/foto-perfil.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "buscar-rota01",
+   "node_id": "799:3414",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/buscar-rota/buscar-rota01.png",
+   "assets": [
+    "_icones/business-center-rounded.svg",
+    "_icones/calendar-clock-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/credit-card-rounded.svg",
+    "_icones/directions-bus-rounded-2.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/filter-list-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/home-rounded-2.svg",
+    "_icones/house-rounded-2.svg",
+    "_icones/my-location-rounded.svg",
+    "_icones/nest-cam-iq-rounded.svg",
+    "_icones/person-rounded.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-2.svg",
+    "_icones/star-rounded-2.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "buscar-rote02",
+   "node_id": "814:4250",
+   "tamanho": [
+    791,
+    1921
+   ],
+   "imagem": "telas/buscar-rota/buscar-rote02.png",
+   "assets": [
+    "_icones/business-center-rounded.svg",
+    "_icones/calendar-clock-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/filter-list-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/house-rounded-2.svg",
+    "_icones/my-location-rounded.svg",
+    "_icones/near-me-rounded.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/star-rounded-2.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "buscar-rota03",
+   "node_id": "814:7303",
+   "tamanho": [
+    791,
+    1800
+   ],
+   "imagem": "telas/buscar-rota/buscar-rota03.png",
+   "assets": [
+    "_icones/calendar-clock-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/directions-bus-rounded.svg",
+    "_icones/directions-walk-rounded.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/filter-list-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/frame-307.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-1.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "rota-detalhes",
+   "node_id": "829:2611",
+   "tamanho": [
+    791,
+    2080
+   ],
+   "imagem": "telas/buscar-rota/rota-detalhes.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/code-2.svg",
+    "_icones/directions-rounded.svg",
+    "_icones/directions-walk-rounded-2.svg",
+    "_icones/dots-2.svg",
+    "_icones/dots.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/frame-307.svg",
+    "_icones/house-rounded.svg",
+    "_icones/map-markers-3.svg",
+    "_icones/map-markers.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-1.svg",
+    "_icones/transfer-within-a-station-rounded.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "rota-detalhes",
+   "node_id": "854:5127",
+   "tamanho": [
+    791,
+    2080
+   ],
+   "imagem": "telas/buscar-rota/rota-detalhes-2.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/code-2.svg",
+    "_icones/directions-rounded.svg",
+    "_icones/directions-walk-rounded-2.svg",
+    "_icones/dots-2.svg",
+    "_icones/dots.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/frame-307.svg",
+    "_icones/house-rounded.svg",
+    "_icones/map-markers-3.svg",
+    "_icones/map-markers.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-1.svg",
+    "_icones/stop-circle-rounded.svg",
+    "_icones/transfer-within-a-station-rounded.svg",
+    "_icones/user-location.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "rota-indo",
+   "node_id": "854:4597",
+   "tamanho": [
+    791,
+    2360
+   ],
+   "imagem": "telas/buscar-rota/rota-indo.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/code-2.svg",
+    "_icones/directions-walk-rounded-2.svg",
+    "_icones/dots-2.svg",
+    "_icones/dots.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/frame-307.svg",
+    "_icones/house-rounded.svg",
+    "_icones/map-markers-3.svg",
+    "_icones/map-markers.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-1.svg",
+    "_icones/stop-circle-rounded.svg",
+    "_icones/transfer-within-a-station-rounded.svg",
+    "_icones/user-location-2.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  },
+  {
+   "secao": "buscar-rota",
+   "nome": "rota-indo",
+   "node_id": "854:5533",
+   "tamanho": [
+    791,
+    2205
+   ],
+   "imagem": "telas/buscar-rota/rota-indo-2.png",
+   "assets": [
+    "_icones/arrow-circle-left-rounded.svg",
+    "_icones/cancel-rounded.svg",
+    "_icones/chevron-right-rounded.svg",
+    "_icones/code-2.svg",
+    "_icones/directions-walk-rounded-2.svg",
+    "_icones/dots-2.svg",
+    "_icones/dots.svg",
+    "_icones/expand-more-rounded.svg",
+    "_icones/frame-295.svg",
+    "_icones/frame-296.svg",
+    "_icones/frame-307.svg",
+    "_icones/house-rounded.svg",
+    "_icones/map-markers-3.svg",
+    "_icones/map-markers.svg",
+    "_icones/rectangle-1-9.svg",
+    "_icones/rectangle-1.svg",
+    "_icones/stop-circle-rounded.svg",
+    "_icones/transfer-within-a-station-rounded.svg",
+    "_icones/user-location-2.svg",
+    "_imagens/mapa-rota.jpg"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "arquivo": "_icones/add-2-rounded.svg",
+   "nome": "add_2_Rounded",
+   "node_id": "I615:1976;615:1954",
+   "tamanho": [
+    28,
+    28
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-01",
+    "cartao-transporte/solicitar-passe-04"
+   ]
+  },
+  {
+   "arquivo": "_icones/add-circle-rounded.svg",
+   "nome": "add_circle_Rounded",
+   "node_id": "I508:1785;27:110",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "cartao-transporte/cartao-recarga",
+    "pontos/locais-salvos"
+   ]
+  },
+  {
+   "arquivo": "_icones/arrow-circle-left-rounded.svg",
+   "nome": "arrow_circle_left_Rounded",
+   "node_id": "I86:4326;216:105",
+   "tamanho": [
+    66,
+    66
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "cartao-transporte/cartao-recarga",
+    "cartao-transporte/cartao-usando",
+    "cartao-transporte/historico",
+    "cartao-transporte/renovar-passe-01",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/renovar-passe-03",
+    "cartao-transporte/renovar-passe-04",
+    "cartao-transporte/renovar-passe-06",
+    "cartao-transporte/solicitar-passe-01",
+    "cartao-transporte/solicitar-passe-02",
+    "cartao-transporte/solicitar-passe-03",
+    "cartao-transporte/solicitar-passe-04",
+    "cartao-transporte/solicitar-passe-05",
+    "cartao-transporte/solicitar-passe-06",
+    "criar-conta/codigo-cel-certio",
+    "criar-conta/codigo-cel-erro",
+    "criar-conta/confirmar-codigo",
+    "criar-conta/fazer-cadastro",
+    "criar-conta/fazer-cadastro-2",
+    "criar-conta/fazer-cadastro-3",
+    "criar-conta/fazer-cadastro-4",
+    "criar-conta/fazer-cadastro-5",
+    "criar-conta/fazer-cadastro-6",
+    "criar-conta/fazer-cadastro-7",
+    "criar-conta/fazer-cadastro-8",
+    "geral/renovar-passe-05",
+    "linhas/linha-detalhe",
+    "pontos/adicionar-local",
+    "pontos/editar-informacoes",
+    "pontos/editar-informacoes-2",
+    "pontos/locais-salvos",
+    "pontos/ponto-detalhe",
+    "pontos/reorganizar-home"
+   ]
+  },
+  {
+   "arquivo": "_icones/arrow-left-rounded.svg",
+   "nome": "arrow_left_Rounded",
+   "node_id": "I86:4335;538:2423",
+   "tamanho": [
+    37,
+    37
+   ],
+   "usado_em": [
+    "criar-conta/fazer-cadastro",
+    "criar-conta/fazer-cadastro-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/business-center-rounded.svg",
+   "nome": "business_center_Rounded",
+   "node_id": "306:1298",
+   "tamanho": [
+    56,
+    56
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rote02",
+    "geral/home",
+    "pontos/locais-salvos"
+   ]
+  },
+  {
+   "arquivo": "_icones/calendar-clock-rounded.svg",
+   "nome": "calendar_clock_Rounded",
+   "node_id": "I814:4801;540:2803",
+   "tamanho": [
+    39,
+    39
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02"
+   ]
+  },
+  {
+   "arquivo": "_icones/calendar-today-rounded.svg",
+   "nome": "calendar_today_Rounded",
+   "node_id": "I538:2439;540:2803",
+   "tamanho": [
+    39,
+    39
+   ],
+   "usado_em": [
+    "cartao-transporte/historico"
+   ]
+  },
+  {
+   "arquivo": "_icones/cancel-rounded.svg",
+   "nome": "cancel_Rounded",
+   "node_id": "720:1967",
+   "tamanho": [
+    64,
+    64
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "linhas/linha-detalhe",
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/chevron-left-rounded.svg",
+   "nome": "chevron_left_Rounded",
+   "node_id": "I614:1767;50:230",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-06",
+    "cartao-transporte/solicitar-passe-06"
+   ]
+  },
+  {
+   "arquivo": "_icones/chevron-right-rounded.svg",
+   "nome": "chevron_right_Rounded",
+   "node_id": "I86:4337;50:202",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login",
+    "cartao-transporte/historico",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/renovar-passe-03",
+    "cartao-transporte/renovar-passe-04",
+    "cartao-transporte/solicitar-passe-01",
+    "cartao-transporte/solicitar-passe-02",
+    "cartao-transporte/solicitar-passe-03",
+    "cartao-transporte/solicitar-passe-05",
+    "criar-conta/codigo-cel-certio",
+    "criar-conta/codigo-cel-erro",
+    "criar-conta/confirmar-codigo",
+    "criar-conta/fazer-cadastro",
+    "criar-conta/fazer-cadastro-2",
+    "criar-conta/fazer-cadastro-3",
+    "criar-conta/fazer-cadastro-4",
+    "criar-conta/fazer-cadastro-5",
+    "criar-conta/fazer-cadastro-6",
+    "criar-conta/fazer-cadastro-7",
+    "criar-conta/fazer-cadastro-8",
+    "criar-conta/popup-pais-responsaveis",
+    "criar-conta/popup-sucesso",
+    "geral/home",
+    "geral/renovar-passe-05",
+    "linhas/linha-detalhe",
+    "linhas/linhas",
+    "pontos/adicionar-local",
+    "pontos/editar-informacoes-2",
+    "pontos/locais-salvos",
+    "pontos/perfil",
+    "pontos/ponto-detalhe",
+    "pontos/pontos"
+   ]
+  },
+  {
+   "arquivo": "_icones/code-2.svg",
+   "nome": "Code",
+   "node_id": "844:3264",
+   "tamanho": [
+    54,
+    54
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/code-3.svg",
+   "nome": "Code",
+   "node_id": "I738:3290;738:3663",
+   "tamanho": [
+    64,
+    64
+   ],
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/code-4.svg",
+   "nome": "Code",
+   "node_id": "773:36489",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/code.svg",
+   "nome": "Code",
+   "node_id": "761:34792",
+   "tamanho": [
+    34,
+    34
+   ],
+   "usado_em": [
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/contactless-rounded-3.svg",
+   "nome": "contactless_Rounded",
+   "node_id": "I405:1637;481:1213",
+   "tamanho": [
+    107,
+    107
+   ],
+   "usado_em": [
+    "cartao-transporte/cartao-usando"
+   ]
+  },
+  {
+   "arquivo": "_icones/contactless-rounded.svg",
+   "nome": "contactless_Rounded",
+   "node_id": "I223:1114;223:1022",
+   "tamanho": [
+    26,
+    26
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao",
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/credit-card-rounded-3.svg",
+   "nome": "credit_card_Rounded",
+   "node_id": "232:1239",
+   "tamanho": [
+    64,
+    64
+   ],
+   "usado_em": [
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/credit-card-rounded-4.svg",
+   "nome": "credit_card_Rounded",
+   "node_id": "I473:1886;395:2294;324:1668",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login",
+    "cartao-transporte/historico"
+   ]
+  },
+  {
+   "arquivo": "_icones/credit-card-rounded.svg",
+   "nome": "credit_card_Rounded",
+   "node_id": "I172:858;219:58",
+   "tamanho": [
+    44,
+    44
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "buscar-rota/buscar-rota01",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/solicitar-passe-01",
+    "geral/home",
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-bus-rounded-2.svg",
+   "nome": "directions_bus_Rounded",
+   "node_id": "I854:5856;324:1762;324:1661",
+   "tamanho": [
+    60,
+    60
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "buscar-rota/buscar-rota01",
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login",
+    "cartao-transporte/cartao-recarga",
+    "cartao-transporte/historico",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/solicitar-passe-01",
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-bus-rounded-3.svg",
+   "nome": "directions_bus_Rounded",
+   "node_id": "232:1277",
+   "tamanho": [
+    64,
+    64
+   ],
+   "usado_em": [
+    "geral/home",
+    "linhas/linhas"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-bus-rounded-4.svg",
+   "nome": "directions_bus_Rounded",
+   "node_id": "I854:6120;395:2265;324:1668",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-bus-rounded.svg",
+   "nome": "directions_bus_Rounded",
+   "node_id": "814:7640",
+   "tamanho": [
+    55,
+    55
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota03"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-rounded.svg",
+   "nome": "directions_Rounded",
+   "node_id": "I787:2921;170:284",
+   "tamanho": [
+    28,
+    28
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-walk-rounded-2.svg",
+   "nome": "directions_walk_Rounded",
+   "node_id": "829:2819",
+   "tamanho": [
+    54,
+    54
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/directions-walk-rounded.svg",
+   "nome": "directions_walk_Rounded",
+   "node_id": "814:7439",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota03"
+   ]
+  },
+  {
+   "arquivo": "_icones/do-not-disturb-on-rounded.svg",
+   "nome": "do_not_disturb_on_Rounded",
+   "node_id": "I508:1785;27:108",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "cartao-transporte/cartao-recarga"
+   ]
+  },
+  {
+   "arquivo": "_icones/done-rounded-2.svg",
+   "nome": "done_Rounded",
+   "node_id": "585:2730",
+   "tamanho": [
+    49,
+    49
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-06",
+    "cartao-transporte/solicitar-passe-06"
+   ]
+  },
+  {
+   "arquivo": "_icones/done-rounded.svg",
+   "nome": "done_Rounded",
+   "node_id": "585:2598",
+   "tamanho": [
+    32,
+    32
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-03",
+    "cartao-transporte/renovar-passe-04",
+    "cartao-transporte/solicitar-passe-02",
+    "cartao-transporte/solicitar-passe-03",
+    "cartao-transporte/solicitar-passe-05",
+    "geral/renovar-passe-05"
+   ]
+  },
+  {
+   "arquivo": "_icones/dots-2.svg",
+   "nome": "Dots",
+   "node_id": "829:2815",
+   "tamanho": [
+    8,
+    54
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/dots.svg",
+   "nome": "Dots",
+   "node_id": "854:2938",
+   "tamanho": [
+    8,
+    31
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/download-rounded-2.svg",
+   "nome": "download_Rounded",
+   "node_id": "I585:2788;219:34",
+   "tamanho": [
+    44,
+    44
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-06",
+    "cartao-transporte/solicitar-passe-06"
+   ]
+  },
+  {
+   "arquivo": "_icones/download-rounded.svg",
+   "nome": "download_Rounded",
+   "node_id": "I538:2131;50:232",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "cartao-transporte/historico",
+    "cartao-transporte/renovar-passe-01",
+    "cartao-transporte/solicitar-passe-04"
+   ]
+  },
+  {
+   "arquivo": "_icones/edit-document-rounded.svg",
+   "nome": "edit_document_Rounded",
+   "node_id": "I482:1944;50:232",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao"
+   ]
+  },
+  {
+   "arquivo": "_icones/edit-rounded.svg",
+   "nome": "edit_Rounded",
+   "node_id": "I615:1964;615:1954",
+   "tamanho": [
+    28,
+    28
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-01",
+    "cartao-transporte/solicitar-passe-04"
+   ]
+  },
+  {
+   "arquivo": "_icones/error-rounded.svg",
+   "nome": "error_Rounded",
+   "node_id": "I451:1705;442:1575",
+   "tamanho": [
+    49,
+    49
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao-sem-login"
+   ]
+  },
+  {
+   "arquivo": "_icones/expand-more-rounded.svg",
+   "nome": "expand_more_Rounded",
+   "node_id": "I86:4335;78:249",
+   "tamanho": [
+    29,
+    29
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "cartao-transporte/historico",
+    "criar-conta/codigo-cel-certio",
+    "criar-conta/codigo-cel-erro",
+    "criar-conta/confirmar-codigo",
+    "criar-conta/fazer-cadastro",
+    "criar-conta/fazer-cadastro-2",
+    "criar-conta/fazer-cadastro-6",
+    "criar-conta/fazer-cadastro-7",
+    "linhas/linha-detalhe",
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/filter-alt-rounded.svg",
+   "nome": "filter_alt_Rounded",
+   "node_id": "I538:2526;540:2803",
+   "tamanho": [
+    39,
+    39
+   ],
+   "usado_em": [
+    "cartao-transporte/historico"
+   ]
+  },
+  {
+   "arquivo": "_icones/filter-list-rounded.svg",
+   "nome": "filter_list_Rounded",
+   "node_id": "I814:6771;540:2803",
+   "tamanho": [
+    39,
+    39
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02"
+   ]
+  },
+  {
+   "arquivo": "_icones/frame-295.svg",
+   "nome": "Frame 295",
+   "node_id": "I814:7235;814:7120",
+   "tamanho": [
+    59,
+    214
+   ],
+   "usado_em": [
+    "_componentes/busca-rota",
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/frame-296.svg",
+   "nome": "Frame 296",
+   "node_id": "I814:7235;814:7136",
+   "tamanho": [
+    54,
+    214
+   ],
+   "usado_em": [
+    "_componentes/busca-rota",
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/frame-307.svg",
+   "nome": "Frame 307",
+   "node_id": "814:7558",
+   "tamanho": [
+    21,
+    21
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/frame-322.svg",
+   "nome": "Frame 322",
+   "node_id": "854:9393",
+   "tamanho": [
+    126,
+    52
+   ],
+   "usado_em": [
+    "pontos/reorganizar-home"
+   ]
+  },
+  {
+   "arquivo": "_icones/frame.svg",
+   "nome": "Frame",
+   "node_id": "938:4473",
+   "tamanho": [
+    229,
+    229
+   ],
+   "usado_em": [
+    "geral/login-2",
+    "geral/login-3"
+   ]
+  },
+  {
+   "arquivo": "_icones/group-2.svg",
+   "nome": "Group",
+   "node_id": "938:4455",
+   "tamanho": [
+    239,
+    78
+   ],
+   "usado_em": [
+    "geral/login-2",
+    "geral/login-3"
+   ]
+  },
+  {
+   "arquivo": "_icones/group-4-2.svg",
+   "nome": "Group 4",
+   "node_id": "I223:1114;223:996",
+   "tamanho": [
+    24,
+    24
+   ],
+   "usado_em": [
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/group-4.svg",
+   "nome": "Group 4",
+   "node_id": "I296:2018;223:996",
+   "tamanho": [
+    22,
+    22
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login"
+   ]
+  },
+  {
+   "arquivo": "_icones/group-5-2.svg",
+   "nome": "Group 5",
+   "node_id": "I223:1114;226:1166",
+   "tamanho": [
+    91,
+    91
+   ],
+   "usado_em": [
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/group-5.svg",
+   "nome": "Group 5",
+   "node_id": "I296:2018;226:1166",
+   "tamanho": [
+    84,
+    84
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao"
+   ]
+  },
+  {
+   "arquivo": "_icones/group.svg",
+   "nome": "Group",
+   "node_id": "938:4464",
+   "tamanho": [
+    188,
+    63
+   ],
+   "usado_em": [
+    "geral/login-2",
+    "geral/login-3"
+   ]
+  },
+  {
+   "arquivo": "_icones/help-rounded.svg",
+   "nome": "help_Rounded",
+   "node_id": "854:7653",
+   "tamanho": [
+    56,
+    56
+   ],
+   "usado_em": [
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/history-rounded.svg",
+   "nome": "history_Rounded",
+   "node_id": "I442:1408;50:232",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login"
+   ]
+  },
+  {
+   "arquivo": "_icones/home-rounded-2.svg",
+   "nome": "home_Rounded",
+   "node_id": "I854:5856;324:1768;324:1668",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "buscar-rota/buscar-rota01",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/solicitar-passe-01",
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/home-rounded.svg",
+   "nome": "home_Rounded",
+   "node_id": "I473:1886;395:2293;324:1661",
+   "tamanho": [
+    60,
+    60
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login",
+    "cartao-transporte/historico",
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/house-rounded-2.svg",
+   "nome": "house_Rounded",
+   "node_id": "217:1129",
+   "tamanho": [
+    56,
+    56
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rote02",
+    "geral/home",
+    "pontos/locais-salvos"
+   ]
+  },
+  {
+   "arquivo": "_icones/house-rounded.svg",
+   "nome": "house_Rounded",
+   "node_id": "829:2784",
+   "tamanho": [
+    54,
+    54
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/icon-2.svg",
+   "nome": "Icon",
+   "node_id": "I86:4162;41:9722",
+   "tamanho": [
+    52,
+    52
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-04",
+    "cartao-transporte/solicitar-passe-03",
+    "criar-conta/fazer-cadastro-4",
+    "criar-conta/fazer-cadastro-5",
+    "geral/login",
+    "geral/login-2",
+    "pontos/editar-informacoes",
+    "pontos/editar-informacoes-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/icon-3.svg",
+   "nome": "Icon",
+   "node_id": "854:9060",
+   "tamanho": [
+    125,
+    125
+   ],
+   "usado_em": [
+    "pontos/perfil"
+   ]
+  },
+  {
+   "arquivo": "_icones/icon-4.svg",
+   "nome": "Icon",
+   "node_id": "854:9069",
+   "tamanho": [
+    150,
+    150
+   ],
+   "usado_em": [
+    "pontos/perfil"
+   ]
+  },
+  {
+   "arquivo": "_icones/icon.svg",
+   "nome": "Icon",
+   "node_id": "I738:3290;738:3678",
+   "tamanho": [
+    41,
+    39
+   ],
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/map-markers-2.svg",
+   "nome": "Map-Markers",
+   "node_id": "I738:3290;738:3665",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/map-markers-3.svg",
+   "nome": "Map-Markers",
+   "node_id": "854:4236",
+   "tamanho": [
+    66,
+    79
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/map-markers.svg",
+   "nome": "Map-Markers",
+   "node_id": "844:3467",
+   "tamanho": [
+    34,
+    34
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/monetization-on-rounded-2.svg",
+   "nome": "monetization_on_Rounded",
+   "node_id": "I296:2021;50:223",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login"
+   ]
+  },
+  {
+   "arquivo": "_icones/monetization-on-rounded.svg",
+   "nome": "monetization_on_Rounded",
+   "node_id": "I172:956;219:34",
+   "tamanho": [
+    44,
+    44
+   ],
+   "usado_em": [
+    "geral/home"
+   ]
+  },
+  {
+   "arquivo": "_icones/my-location-rounded.svg",
+   "nome": "my_location_Rounded",
+   "node_id": "814:7477",
+   "tamanho": [
+    52,
+    52
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rote02"
+   ]
+  },
+  {
+   "arquivo": "_icones/near-me-rounded.svg",
+   "nome": "near_me_Rounded",
+   "node_id": "I814:6860;814:6985",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rote02"
+   ]
+  },
+  {
+   "arquivo": "_icones/nest-cam-iq-rounded-4.svg",
+   "nome": "nest_cam_iq_Rounded",
+   "node_id": "I395:2237;324:1668",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "_componentes/navbar"
+   ]
+  },
+  {
+   "arquivo": "_icones/nest-cam-iq-rounded.svg",
+   "nome": "nest_cam_iq_Rounded",
+   "node_id": "232:1316",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "buscar-rota/buscar-rota01",
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login",
+    "cartao-transporte/historico",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/solicitar-passe-01",
+    "geral/home",
+    "linhas/linha-detalhe",
+    "pontos/pontos"
+   ]
+  },
+  {
+   "arquivo": "_icones/open-in-new-rounded.svg",
+   "nome": "open_in_new_Rounded",
+   "node_id": "I508:1859;50:202",
+   "tamanho": [
+    48,
+    48
+   ],
+   "usado_em": [
+    "cartao-transporte/cartao-recarga",
+    "cartao-transporte/popup-pagamento"
+   ]
+  },
+  {
+   "arquivo": "_icones/person-rounded-2.svg",
+   "nome": "person_Rounded",
+   "node_id": "I395:2322;324:1668",
+   "tamanho": [
+    72,
+    72
+   ],
+   "usado_em": [
+    "_componentes/navbar"
+   ]
+  },
+  {
+   "arquivo": "_icones/person-rounded.svg",
+   "nome": "person_Rounded",
+   "node_id": "I854:5856;325:1346;324:1661",
+   "tamanho": [
+    60,
+    60
+   ],
+   "usado_em": [
+    "_componentes/navbar",
+    "buscar-rota/buscar-rota01",
+    "cartao-transporte/aba-cartao",
+    "cartao-transporte/aba-cartao-sem-login",
+    "cartao-transporte/historico",
+    "cartao-transporte/renovar-passe-02",
+    "cartao-transporte/solicitar-passe-01",
+    "geral/home",
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/picture-as-pdf-rounded.svg",
+   "nome": "picture_as_pdf_Rounded",
+   "node_id": "I614:1574;219:58",
+   "tamanho": [
+    44,
+    44
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-06",
+    "cartao-transporte/solicitar-passe-06"
+   ]
+  },
+  {
+   "arquivo": "_icones/ponto-proximo.svg",
+   "nome": "Ponto-Próximo",
+   "node_id": "I738:3290;738:3666",
+   "tamanho": [
+    59,
+    59
+   ],
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/progress-bars-2.svg",
+   "nome": "Progress Bars",
+   "node_id": "585:2726",
+   "tamanho": [
+    171,
+    6
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-06",
+    "cartao-transporte/solicitar-passe-06"
+   ]
+  },
+  {
+   "arquivo": "_icones/progress-bars-3.svg",
+   "nome": "Progress Bars",
+   "node_id": "585:2547",
+   "tamanho": [
+    175,
+    6
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-03",
+    "cartao-transporte/renovar-passe-04",
+    "cartao-transporte/solicitar-passe-02",
+    "cartao-transporte/solicitar-passe-05",
+    "geral/renovar-passe-05"
+   ]
+  },
+  {
+   "arquivo": "_icones/progress-bars.svg",
+   "nome": "Progress Bars",
+   "node_id": "585:2602",
+   "tamanho": [
+    159,
+    6
+   ],
+   "usado_em": [
+    "cartao-transporte/solicitar-passe-03"
+   ]
+  },
+  {
+   "arquivo": "_icones/radio-2.svg",
+   "nome": "Radio",
+   "node_id": "I585:2116;585:2217",
+   "tamanho": [
+    40,
+    40
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-04",
+    "cartao-transporte/solicitar-passe-03"
+   ]
+  },
+  {
+   "arquivo": "_icones/radio.svg",
+   "nome": "Radio",
+   "node_id": "615:1816",
+   "tamanho": [
+    27,
+    27
+   ],
+   "usado_em": [
+    "cartao-transporte/renovar-passe-01",
+    "cartao-transporte/solicitar-passe-04"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-1-2.svg",
+   "nome": "Rectangle 1",
+   "node_id": "I712:1944;621:3464;376:1440;626:1870",
+   "tamanho": [
+    57,
+    5
+   ],
+   "usado_em": [
+    "geral/home",
+    "linhas/linhas",
+    "pontos/pontos"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-1-5.svg",
+   "nome": "Rectangle 1",
+   "node_id": "I787:3076;621:3105",
+   "tamanho": [
+    69,
+    6
+   ],
+   "usado_em": [
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-1-6.svg",
+   "nome": "Rectangle 1",
+   "node_id": "I637:1918;621:3156;376:1440;626:1749",
+   "tamanho": [
+    72,
+    7
+   ],
+   "usado_em": [
+    "linhas/linhas",
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-1-8.svg",
+   "nome": "Rectangle 1",
+   "node_id": "I773:35462;626:1870",
+   "tamanho": [
+    92,
+    9
+   ],
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-1-9.svg",
+   "nome": "Rectangle 1",
+   "node_id": "720:1965",
+   "tamanho": [
+    100,
+    10
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "linhas/linha-detalhe",
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-1.svg",
+   "nome": "Rectangle 1",
+   "node_id": "I787:3072;626:1749",
+   "tamanho": [
+    63,
+    6
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/rectangle-2.svg",
+   "nome": "Rectangle 2",
+   "node_id": "I814:7235;814:7135",
+   "tamanho": [
+    3,
+    39
+   ],
+   "usado_em": [
+    "_componentes/busca-rota",
+    "buscar-rota/buscar-rota01"
+   ]
+  },
+  {
+   "arquivo": "_icones/school-rounded.svg",
+   "nome": "school_Rounded",
+   "node_id": "I508:1906;492:1267",
+   "tamanho": [
+    79,
+    79
+   ],
+   "usado_em": [
+    "cartao-transporte/cartao-recarga"
+   ]
+  },
+  {
+   "arquivo": "_icones/search.svg",
+   "nome": "search",
+   "node_id": "I165:831;166:833",
+   "tamanho": [
+    40,
+    40
+   ],
+   "usado_em": [
+    "geral/home",
+    "linhas/linhas",
+    "pontos/pontos"
+   ]
+  },
+  {
+   "arquivo": "_icones/star-rounded-2.svg",
+   "nome": "star_Rounded",
+   "node_id": "312:1287",
+   "tamanho": [
+    56,
+    56
+   ],
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rote02",
+    "geral/home",
+    "linhas/linhas",
+    "pontos/locais-salvos",
+    "pontos/pontos"
+   ]
+  },
+  {
+   "arquivo": "_icones/star-rounded.svg",
+   "nome": "star_Rounded",
+   "node_id": "I854:9842;170:284",
+   "tamanho": [
+    28,
+    28
+   ],
+   "usado_em": [
+    "pontos/ponto-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/stop-circle-rounded.svg",
+   "nome": "stop_circle_Rounded",
+   "node_id": "I854:5839;854:5454",
+   "tamanho": [
+    28,
+    28
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/swap-vert-rounded.svg",
+   "nome": "swap_vert_Rounded",
+   "node_id": "I773:36118;776:2749",
+   "tamanho": [
+    39,
+    39
+   ],
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  {
+   "arquivo": "_icones/switch.svg",
+   "nome": "Switch",
+   "node_id": "854:9093",
+   "tamanho": [
+    78,
+    48
+   ],
+   "usado_em": [
+    "pontos/perfil"
+   ]
+  },
+  {
+   "arquivo": "_icones/text.svg",
+   "nome": "Text",
+   "node_id": "86:4108",
+   "tamanho": [
+    207,
+    132
+   ],
+   "usado_em": [
+    "geral/login"
+   ]
+  },
+  {
+   "arquivo": "_icones/transfer-within-a-station-rounded.svg",
+   "nome": "transfer_within_a_station_Rounded",
+   "node_id": "854:4119",
+   "tamanho": [
+    54,
+    54
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/user-location-2.svg",
+   "nome": "User-Location",
+   "node_id": "854:4906",
+   "tamanho": [
+    100,
+    120
+   ],
+   "usado_em": [
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/user-location.svg",
+   "nome": "User-Location",
+   "node_id": "854:5363",
+   "tamanho": [
+    59,
+    59
+   ],
+   "usado_em": [
+    "buscar-rota/rota-detalhes-2"
+   ]
+  },
+  {
+   "arquivo": "_icones/vector.svg",
+   "nome": "Vector",
+   "node_id": "I939:4464;284:1612",
+   "tamanho": [
+    161,
+    106
+   ],
+   "usado_em": [
+    "geral/login"
+   ]
+  }
+ ],
+ "componentes": [
+  {
+   "arquivo": "_componentes/busca-rota.svg",
+   "nome": "Busca-Rota",
+   "node_id": "814:7225"
+  },
+  {
+   "arquivo": "_componentes/navbar.svg",
+   "nome": "NavBar",
+   "node_id": "325:1401"
+  }
+ ],
+ "bitmaps": {
+  "13a90a3862e5f0fbe53fad457de4041ad80eb6a1": {
+   "arquivo": "_imagens/mapa-linha-detalhe.jpg",
+   "usado_em": [
+    "linhas/linha-detalhe"
+   ]
+  },
+  "1834af465fc6a1757c85adbed939b96d92d5b68e": {
+   "arquivo": "_imagens/foto-perfil.jpg",
+   "usado_em": [
+    "cartao-transporte/cartao-usando",
+    "pontos/perfil"
+   ]
+  },
+  "398cf172bf2902213ebcf67f93a2c5d4a015e904": {
+   "arquivo": "_imagens/mapa-rota.jpg",
+   "usado_em": [
+    "buscar-rota/buscar-rota01",
+    "buscar-rota/buscar-rota03",
+    "buscar-rota/buscar-rote02",
+    "buscar-rota/rota-detalhes",
+    "buscar-rota/rota-detalhes-2",
+    "buscar-rota/rota-indo",
+    "buscar-rota/rota-indo-2",
+    "pontos/ponto-detalhe"
+   ]
+  }
+ }
+}

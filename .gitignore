@@ -1,6 +1,14 @@
 ### Config padrão
 .obsidian
-.images
 .context
 .vscode
 .idea
+
+### Local, não versionado
+.venv
+.exercicios
+.pages
+.outros
+pdf-mini-curso.zip
+scripts
+
