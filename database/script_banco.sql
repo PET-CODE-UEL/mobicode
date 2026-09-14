@@ -16,7 +16,7 @@ CREATE TABLE usuario (
     data_nascimento DATE NOT NULL,
     email VARCHAR(160) NOT NULL UNIQUE,
     senha_hash VARCHAR(72) NOT NULL,
-    celular CHAR(11) NOT NULL,
+    celular CHAR(11) NOT NULL UNIQUE,
     cep CHAR(8) NOT NULL,
     endereco VARCHAR(200) NOT NULL,
     foto_url VARCHAR(300),
@@ -158,7 +158,7 @@ CREATE TABLE responsavel (
     cpf CHAR(11) NOT NULL UNIQUE,
     rg VARCHAR(20),
     data_nascimento DATE NOT NULL,
-    telefone CHAR(11) NOT NULL,
+    telefone CHAR(11) NOT NULL UNIQUE,
     cep CHAR(8) NOT NULL,
     endereco VARCHAR(200) NOT NULL
 );

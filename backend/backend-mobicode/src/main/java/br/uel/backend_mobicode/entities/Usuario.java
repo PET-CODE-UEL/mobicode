@@ -3,8 +3,10 @@ package br.uel.backend_mobicode.entities;
 import jakarta.persistence.*;
 
 import java.time.OffsetDateTime;
+import java.time.LocalDate;
 
-
+@Entity
+@Table(name = "usuario")
 public class Usuario {
     
     @Id
@@ -21,7 +23,7 @@ public class Usuario {
     private String rg;
 
     @Column (nullable = false)
-    private String dataNascimento;
+    private LocalDate dataNascimento;
 
     @Column (nullable = false, unique = true, length = 160)
     private String email;
@@ -29,7 +31,7 @@ public class Usuario {
     @Column (nullable = false, length = 72)
     private String senhaHash;
 
-    @Column (nullable = false, length = 11)
+    @Column (nullable = false, length = 11, unique = true)
     private String celular;
 
     @Column (nullable = false, length = 8)
