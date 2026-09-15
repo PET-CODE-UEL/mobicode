@@ -3,7 +3,6 @@ package br.uel.backend_mobicode.entities;
 import jakarta.persistence.*;
 
 import java.time.OffsetDateTime;
-import java.time.LocalDate;
 
 @Entity
 @Table(name = "verificacao")
