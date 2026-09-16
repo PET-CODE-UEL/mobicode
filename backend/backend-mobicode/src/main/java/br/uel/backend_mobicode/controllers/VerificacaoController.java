@@ -3,7 +3,6 @@ package br.uel.backend_mobicode.controllers;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.ResponseEntity;
-import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.http.HttpStatus;
 
 import java.time.OffsetDateTime;
@@ -73,7 +72,9 @@ public class VerificacaoController {
     /*
     * Método para verificar um código.
     * Recebe o ID da verificação e o código a ser verificado.
-    * Retorna uma resposta indicando se o código é válido ou não, e o número de tentativas restantes.
+    * Retorna uma resposta indicando se o código é válido ou não. 
+    * Caso não seja válido, retorna também o número de tentativas.
+    * Caso seja válido, atualiza a flag de verificação do usuário e retorna a data de expiração do código (para ser validado no frontend).
     */
     @PostMapping("/verificar")
     public ResponseEntity<?> verificar(@RequestBody VerificarCodigoDTO verificador) {

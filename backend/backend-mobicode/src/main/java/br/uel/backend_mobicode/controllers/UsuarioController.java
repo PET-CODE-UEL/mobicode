@@ -9,12 +9,8 @@ import java.util.Map;
 import java.util.Optional;
 
 import br.uel.backend_mobicode.entities.Usuario;
-import br.uel.backend_mobicode.entities.Responsavel;
-import br.uel.backend_mobicode.entities.Verificacao;
 
 import br.uel.backend_mobicode.repositories.UsuarioRepository;
-import br.uel.backend_mobicode.repositories.ResponsavelRepository;
-import br.uel.backend_mobicode.repositories.VerificacaoRepository;
 
 import br.uel.backend_mobicode.dto.LoginRequestDTO;
 import br.uel.backend_mobicode.dto.UsuarioResponseDTO;
@@ -26,9 +22,6 @@ public class UsuarioController {
     
     @Autowired 
     private UsuarioRepository usuarioRepository;
-    
-    @Autowired 
-    private ResponsavelRepository responsavelRepository;
 
     private final BCryptPasswordEncoder encoder = new BCryptPasswordEncoder(); // Método Hash para a senha
 
