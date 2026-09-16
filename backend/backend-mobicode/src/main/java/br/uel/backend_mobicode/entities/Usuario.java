@@ -55,6 +55,10 @@ public class Usuario {
     @Column (nullable = false)
     private OffsetDateTime atualizadoEm;
 
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "responsavel_id")
+    private Responsavel responsavel;
+
     public Long getId() {
         return id;
     }
@@ -173,6 +177,14 @@ public class Usuario {
 
     public void setAtualizadoEm(OffsetDateTime atualizadoEm) {
         this.atualizadoEm = atualizadoEm;
+    }
+
+    public Responsavel getResponsavel() {
+        return responsavel;
+    }
+
+    public void setResponsavel(Responsavel responsavel) {
+        this.responsavel = responsavel;
     }
 }
 

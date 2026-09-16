@@ -32,10 +32,74 @@ public class Verificacao {
     private OffsetDateTime usadoEm;
 
     @Column (nullable = false)
-    private Short tentativas = 0;
+    private short tentativas = 0;
 
     @Column (nullable = false)
     private OffsetDateTime criadoEm = OffsetDateTime.now();
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Usuario getUsuario() {
+        return usuario;
+    }
+
+    public void setUsuario(Usuario usuario) {
+        this.usuario = usuario;
+    }
+
+    public String getCanal() {
+        return canal;
+    }
+
+    public void setCanal(String canal) {
+        this.canal = canal;
+    }
+
+    public String getFinalidade() {
+        return finalidade;
+    }
+
+    public void setFinalidade(String finalidade) {
+        this.finalidade = finalidade;
+    }
+
+    public String getCodigo() {
+        return codigo;
+    }
+    
+    public void setCodigo(String codigo) {
+        this.codigo = codigo;
+    }
+
+    public OffsetDateTime getExpiraEm() {
+        return expiraEm;
+    }
+
+    public void setExpiraEm(OffsetDateTime expiraEm) {
+        this.expiraEm = expiraEm;
+    }
+
+    public OffsetDateTime getUsadoEm() {
+        return usadoEm;
+    }
+
+    public void setUsadoEm(OffsetDateTime usadoEm) {
+        this.usadoEm = usadoEm;
+    }
+
+    public short getTentativas() {
+        return tentativas;
+    }
+
+    public void setTentativas(short tentativas) {
+        this.tentativas = tentativas;
+    }
 
 }
 

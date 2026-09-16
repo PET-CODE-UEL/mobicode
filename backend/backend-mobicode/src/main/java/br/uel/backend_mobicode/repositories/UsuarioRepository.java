@@ -17,6 +17,8 @@ public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
 
     Optional<Usuario> findByCelular(String celular);
 
+    Optional<Usuario> findById(Long id);
+
     @Query ("SELECT u FROM Usuario u WHERE u.email = :login OR u.cpf = :login OR u.celular = :login")
     Optional<Usuario> findByLogin(@Param("login") String login);
     

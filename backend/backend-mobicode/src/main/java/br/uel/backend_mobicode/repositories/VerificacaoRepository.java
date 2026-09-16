@@ -9,6 +9,4 @@ import java.util.Optional;
 
 @Repository 
 public interface VerificacaoRepository extends JpaRepository<Verificacao, Long> {
-    
-    
 }

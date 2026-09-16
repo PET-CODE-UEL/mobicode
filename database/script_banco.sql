@@ -23,7 +23,8 @@ CREATE TABLE usuario (
     email_verificado BOOLEAN NOT NULL DEFAULT false,
     celular_verificado BOOLEAN NOT NULL DEFAULT false,
     criado_em TIMESTAMPTZ NOT NULL DEFAULT now(),
-    atualizado_em TIMESTAMPTZ NOT NULL DEFAULT now()
+    atualizado_em TIMESTAMPTZ NOT NULL DEFAULT now(),
+    responsavel_id BIGINT REFERENCES responsavel(id) ON DELETE SET NULL
 );
 
 CREATE TABLE preferencia (
