@@ -1,0 +1,33 @@
+[tools]
+flutter = "3.47.4"
+
+[env]
+# Endereço do backend. No emulador Android use http://10.0.2.2:8080
+API_URL = "http://localhost:8080"
+
+[tasks.deps]
+description = "Baixa as dependências do pub"
+run = "flutter pub get"
+
+[tasks.dev]
+description = "Roda o app no Linux desktop apontando para API_URL"
+depends = ["deps"]
+run = "flutter run -d linux --dart-define=API_URL=$API_URL"
+
+[tasks."dev:sim"]
+description = "Roda o app no Linux desktop com a API simulada em memória, sem back"
+depends = ["deps"]
+run = "flutter run -d linux --dart-define=API_SIMULADA=true"
+
+[tasks.web]
+description = "Roda o app no Chrome apontando para API_URL"
+depends = ["deps"]
+run = "flutter run -d chrome --dart-define=API_URL=$API_URL"
+
+[tasks.analyze]
+description = "Análise estática"
+run = "flutter analyze"
+
+[tasks.test]
+description = "Testes de widget"
+run = "flutter test"

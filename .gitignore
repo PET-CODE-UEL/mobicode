@@ -3,6 +3,8 @@
 .context
 .vscode
 .idea
+.claude
+CLAUDE.md
 
 ### Local, não versionado
 .venv
